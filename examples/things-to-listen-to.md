@@ -1,6 +1,6 @@
 # 🎧 Things to listen to
 
-Things whose main purpose is to be listened to, at the level of a format or kind of audio rather than a genre. Music genres have their own list, so they fold into song, instrumental, playlist and the like; sermons and talks fold into speech, birdsong and rain into nature sounds, text-to-speech into voice clone. Each row is read as shine/shade pairs by rank, and every explanation names its mirror. The 'voice' attribute says whether it is sung, spoken, wordless or mixed. 70 items fill 88 slots; the 18 blanks in Q are for ways of listening nobody has named yet. Drafted by Claude Opus.
+Things whose main purpose is to be listened to, at the level of a format or kind of audio rather than a genre. Music genres have their own list, so they fold into song, instrumental, playlist and the like; sermons and talks fold into speech, birdsong and rain into nature sounds, text-to-speech into voice clone. Each row is read as shine/shade pairs by rank, and every explanation names its mirror. The 'voice' attribute says whether it is sung, spoken, wordless or mixed. 74 items fill 88 slots; the 14 blanks in Q are for ways of listening nobody has named yet. Drafted by Claude Opus.
 
 | TYR | tier | items |
 | --- | --- | --- |
@@ -10,27 +10,27 @@ Things whose main purpose is to be listened to, at the level of a format or kind
 | E | evil | 🎭 Opera, 🫥 Subliminal audio, 🔢 Numbers station, ☎️ Hold music, 🔔 Jingle, 🏳️ National anthem, 🔀 Mashup |
 | B | basic | ⛪ Choir, 📰 News broadcast, 📖 Audiobook, 🗺️ Audio tour, 🤝 Interview, ⚓ Shipping forecast, 🎞️ Radio documentary |
 | D | disgust | 💨 Fart, 📱 Voice memo, 🏴‍☠️ Bootleg recording, 🚨 Police scanner, 🤬 Shock jock, 🚂 Machine sounds, 🎚️ Field recording |
-| C | cure | 🌧️ Nature sounds, 🧸 Children's record, 📜 Speech, 〰️ White noise, 📢 Talk radio, 🦯 Audio description |
-| R | root | 🔥 Storytelling, 🌙 Lullaby, 🧘 Guided meditation, ❤️ Heartbeat, 🗂️ Oral history, 🐐 Yodeling |
+| C | cure | 🌧️ Nature sounds, 🧸 Children's record, 📜 Speech, 〰️ White noise, 📢 Talk radio, 🦯 Audio description, 🪜 Musical scale |
+| R | root | 🔥 Storytelling, 🌙 Lullaby, 🧘 Guided meditation, ❤️ Heartbeat, 🗂️ Oral history, 🐐 Herding calls, 🪷 Drone |
 | F | funny | 👣 Foley, 😂 Stand-up comedy, 😵‍💫 Hypnosis, 📳 Ringtone, 🎪 Variety show, 📺 Theme song |
 | T | trick | 💥 Sound FX, 📞 Prank call, 👄 ASMR, 🖥️ System sound, 🎛️ DJ mix, 🖋️ Poetry reading |
-| Q | question | 👻 EVP, 🤫 Silence, 🐋 Whale song, 🔁 Cover song, 📀 Time capsule, 📼 Test recording,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,  ,   |
-| K | knockoff | 👏 Laugh track, 🎼 Karaoke track, 🌌 Space sounds, ⏩ Book summary, 🦜 Voice clone, 🤖 AI-generated song |
+| Q | question | 👻 EVP, 🤫 Silence, 🐋 Whale song, 🔁 Cover song, 📀 Time capsule, 📼 Test recording, 🐾 Animal translation |
+| K | knockoff | 👏 Laugh track, 🎼 Karaoke track, 🌌 Space sounds, ⏩ Book summary, 🦜 Voice clone, 🤖 AI-generated song, 🦆 Animal calls |
 
 ```json
 {
   "created": "2026-12-07T21:40:00Z",
   "creator": "Claude Opus & smg108f",
-  "description": "Things whose main purpose is to be listened to, at the level of a format or kind of audio rather than a genre. Music genres have their own list, so they fold into song, instrumental, playlist and the like; sermons and talks fold into speech, birdsong and rain into nature sounds, text-to-speech into voice clone. Each row is read as shine/shade pairs by rank, and every explanation names its mirror. The 'voice' attribute says whether it is sung, spoken, wordless or mixed. 70 items fill 88 slots; the 18 blanks in Q are for ways of listening nobody has named yet. Drafted by Claude Opus.",
+  "description": "Things whose main purpose is to be listened to, at the level of a format or kind of audio rather than a genre. Music genres have their own list, so they fold into song, instrumental, playlist and the like; sermons and talks fold into speech, birdsong and rain into nature sounds, text-to-speech into voice clone. Each row is read as shine/shade pairs by rank, and every explanation names its mirror. The 'voice' attribute says whether it is sung, spoken, wordless or mixed. 74 items fill 88 slots; the 14 blanks in Q are for ways of listening nobody has named yet. Drafted by Claude Opus.",
   "format": "tyrlist/0.1",
   "items": [
     {
       "details": {
-        "description": "Repeated sacred lines or syllables, from mantra to plainchant, sung or intoned to focus the listener.",
+        "description": "Sacred words or syllables voiced in a set way: Gregorian, Byzantine and Znamenny chant, Tibetan chant, Tendai and Shingon shōmyō, Quranic recitation, Jewish cantillation, Sufi dhikr, Hasidic niggunim, japa mantra and Gurbani kirtan.",
         "voice": "sung"
       },
       "edits": 0,
-      "explanation": "Unites people by voicing the same words, believing the words have real power to change the universe. Lyrical song's mirror: the sacred mantra.",
+      "explanation": "Unsurpassed at one thing: a single repeated line held by breath and discipline. Lyrical song's mirror: sacred words kept by monks instead of words sold by stars.",
       "glyph": "🕉️",
       "id": "279F8A1C-6B85-4CD7-A59B-96E5C88C5D43",
       "locked": false,
@@ -44,7 +44,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 0,
-      "explanation": "Music made in solitude with no machine at all, not even one that builds instruments; by the purist's measure, the highest kind of human music. Podcast's mirror: one voice alone, as craft instead of as idol.",
+      "explanation": "Unsurpassed at one thing: a single mouth playing the whole drum kit, built pattern by pattern with drilling. Podcast's mirror: one mouth and a mic, mastered rather than merely owned.",
       "glyph": "🗣️",
       "id": "84AD6F05-5781-4C56-8FBC-9DFC0E4A4D08",
       "locked": false,
@@ -72,7 +72,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "sung"
       },
       "edits": 0,
-      "explanation": "The famous one, uniting crowds who sing the same words; the emotional high is real, even if the magic is an illusion. Chant's mirror: the popular mantra.",
+      "explanation": "The famous one. Charts, awards and playlists are built to rank it. Chant's mirror: words sung for fame instead of devotion.",
       "glyph": "🎤",
       "id": "9B8914F1-B94F-481E-8862-A7FF2734C76E",
       "locked": false,
@@ -86,7 +86,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "spoken"
       },
       "edits": 0,
-      "explanation": "Took over listening and then viewing: hours of watching people talk, fed by loneliness and a longing to hear from a guru who seems to know everything. Beatbox's mirror: one voice alone, as idol instead of as craft.",
+      "explanation": "Everybody has one, every app ranks them, and most fight for a spot in the top 100. Beatbox's mirror: anyone with a mouth and a mic, competing for the crowd.",
       "glyph": "🎙️",
       "id": "66BE3C1D-517F-4872-B086-9F19E4830093",
       "locked": false,
@@ -142,7 +142,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 5,
-      "explanation": "One voice carrying two layers of information at once, inviting you to decode the second. It may be calling the sky gods, or keeping room for complex communication until it's needed. Numbers station's mirror: the double message turned toward the heavens.",
+      "explanation": "One voice singing two notes at once, a drone and a whistling overtone above it; the second line opens up to those who study it. Numbers station's mirror: a hidden voice inside the obvious one.",
       "glyph": "🏔️",
       "id": "996C4CB9-8B0A-44AE-AA0B-191E9C53A8FF",
       "locked": false,
@@ -156,7 +156,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "spoken"
       },
       "edits": 0,
-      "explanation": "At its best it paints worlds in the listener's mind more vivid than any screen could. At its worst it's a joke holding your attention on nothing. Hold music's mirror: the attention-holder at its greatest potential.",
+      "explanation": "Voice, foley and music combine into a picture you make yourself; many skills, each studied, feels like alchemy. Hold music's mirror: both keep you on the line, but one earns it.",
       "glyph": "📻",
       "id": "168113E1-EC4B-4D00-8ECA-DDF629C1065D",
       "locked": false,
@@ -198,7 +198,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 1,
-      "explanation": "Two tones, one per ear, that the brain fuses into a third by agreement; rewards study of how hearing works. Mashup's mirror: two signals combined by consent, like a duet.",
+      "explanation": "Two slightly different tones, one per ear, that the brain fuses into a third; the craft is in the frequencies and rewards study of how hearing works. Mashup's mirror: two signals combined into something neither held.",
       "glyph": "🎧",
       "id": "29037006-4518-49EC-B539-145CF4D4857D",
       "locked": false,
@@ -240,7 +240,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "spoken"
       },
       "edits": 0,
-      "explanation": "A plain voice that makes you suspect a hidden message, and you can't decode it without the key. It may be calling operatives to sabotage, or just keeping the channel open. Throat singing's mirror: the double message turned toward the shadows.",
+      "explanation": "Sinister by design: a voice reading digits to someone you'll never know, useful only if you hold the key. Throat singing's mirror: a hidden message inside a plain signal.",
       "glyph": "🔢",
       "id": "FE9F96A7-D265-4339-AD09-3A9923F430ED",
       "locked": false,
@@ -254,7 +254,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "mixed"
       },
       "edits": 0,
-      "explanation": "A touch of evil: a system holding your attention while it decides when to get to you, checking now and then that you haven't hung up. The right ambient piece could hold you for hours. Radio drama's mirror: the attention-holder at its most captive.",
+      "explanation": "A system makes you listen to it, on a loop, at phone quality. Radio drama's mirror: captive listening with nothing to imagine.",
       "glyph": "☎️",
       "id": "ABD397E1-77C1-4B53-8720-B477E3B8C8E8",
       "locked": false,
@@ -296,7 +296,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "mixed"
       },
       "edits": 2,
-      "explanation": "Two songs combined by a third party who asks for consent only after it turns out to be marketable. Brilliant in a master's hands, but not something you'd recommend. Binaural beats' mirror: combination without consent.",
+      "explanation": "Two songs forced together without permission from either; a headache for rights holders, divisive for fans, brilliant only in a master's hands. Binaural beats' mirror: two signals layered into one.",
       "glyph": "🔀",
       "id": "DC059A30-1D74-4D52-8573-FBD198A92595",
       "locked": false,
@@ -310,7 +310,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "sung"
       },
       "edits": 2,
-      "explanation": "Many bodies breathing as one, bringing out the best in each other. Fart's mirror: both are wind instruments, and the same 'us' that harmonizes also shapes a 'them'.",
+      "explanation": "Dozens of voices blended into one sound, each singer keeping to their part and section. Fart's mirror: the body's air disciplined into harmony instead of let loose.",
       "glyph": "⛪",
       "id": "33E05812-2091-42DA-A2DF-48247F970F1A",
       "locked": false,
@@ -352,7 +352,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "spoken"
       },
       "edits": 0,
-      "explanation": "A public service with a dependable function, minus the point of view a human guide would bring. Police scanner's mirror: it looks for what's worth admiring.",
+      "explanation": "Follows the route, stop by stop, exactly as numbered. Police scanner's mirror: a guide to where you are, against a feed of where the trouble is.",
       "glyph": "🗺️",
       "id": "AA16182D-76B1-4A37-A96F-EB6ADEE2DEE3",
       "locked": false,
@@ -408,7 +408,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 0,
-      "explanation": "The sound of 'them': offensive, crude, ungovernable. Yet every language has a word for it, and it unites every creature with a gut. Choir's mirror: the other wind instrument.",
+      "explanation": "The purest recoil in audio: crude, ungovernable and gross, which is why it never stops being heard. Choir's mirror: breath with no discipline at all.",
       "glyph": "💨",
       "id": "8778DBA5-B2D2-47BB-AA00-2D66DB927142",
       "locked": false,
@@ -450,7 +450,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "spoken"
       },
       "edits": 0,
-      "explanation": "A public service with a dependable function and no human point of view, biased toward the worst thing happening nearby. Hard to stomach, which is part of the pull. Audio tour's mirror: it looks for what's gone wrong.",
+      "explanation": "Raw, live and often grim; hard to stomach, which is part of the pull. Audio tour's mirror: the city narrated by its emergencies.",
       "glyph": "🚨",
       "id": "BF6D26D0-4C7A-4B10-9136-A4A1D429E800",
       "locked": false,
@@ -478,7 +478,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 2,
-      "explanation": "Crude to a biological ear: engines, whistles and foghorns built for function, not comfort. Some prefer a machine's steady timing to crowd noise, but a train crash startles anyone. Shipping forecast's mirror: the warning blasted instead of read.",
+      "explanation": "Foghorns, steam whistles and engines: loud, crude and built for function, not ears. Shipping forecast's mirror: the same warning blasted instead of read.",
       "glyph": "🚂",
       "id": "A5C2B187-F9F7-4D6B-ACDF-28F471F7BE77",
       "locked": false,
@@ -586,6 +586,20 @@ Things whose main purpose is to be listened to, at the level of a format or kind
     },
     {
       "details": {
+        "description": "Scales and modes heard on their own, from solfège and practice drills to ragas and maqamat laid out note by note.",
+        "voice": "mixed"
+      },
+      "edits": 0,
+      "explanation": "Preaches a correct way to divide sound into notes, and the chromatic scale claims to be the right one. Stay inside it and nothing sounds wrong; the pentatonic barely lets you miss. Drone's mirror: the tone ordered and made safe.",
+      "glyph": "🪜",
+      "id": "7C9780DF-5672-48DE-A61F-ABAB9C9729AB",
+      "locked": false,
+      "rank": 7,
+      "tier": "C",
+      "title": "Musical scale"
+    },
+    {
+      "details": {
         "description": "Stories told aloud by a teller, from oral tradition to bedtime stories.",
         "voice": "spoken"
       },
@@ -656,17 +670,31 @@ Things whose main purpose is to be listened to, at the level of a format or kind
     },
     {
       "details": {
-        "description": "Singing that flips rapidly between chest and head voice, from mountain calls to country and cowboy songs.",
+        "description": "Pastoral calls and the singing that grew from them: Alpine yodeling, Scandinavian kulning, Sámi joik and other herders' voices.",
         "voice": "sung"
       },
       "edits": 0,
-      "explanation": "The Alpine herder's call across valleys before it was ever a song, and a root of early country music. Audio description's mirror: a voice carried to someone who can't see you.",
+      "explanation": "The voice thrown across valleys and pastures to call the herd home, long before it was a song, and a root of yodeled country music. Audio description's mirror: a voice carried to someone who can't see you.",
       "glyph": "🐐",
       "id": "F67CAA7F-8D81-41AC-9A68-272865B8C433",
       "locked": false,
       "rank": 6,
       "tier": "R",
-      "title": "Yodeling"
+      "title": "Herding calls"
+    },
+    {
+      "details": {
+        "description": "Sustained tones listened to for themselves: tanpura, didgeridoo, Byzantine ison, bagpipe drones, singing bowls and sound baths.",
+        "voice": "mixed"
+      },
+      "edits": 0,
+      "explanation": "Probably the first music anyone made: a held tone in a resonant cave, before anyone divided sound into notes. Every melody grew from it. Musical scale's mirror: the raw tone before it was ordered.",
+      "glyph": "🪷",
+      "id": "B0B1F827-8BB5-48E2-BEE7-04D9674E2169",
+      "locked": false,
+      "rank": 7,
+      "tier": "R",
+      "title": "Drone"
     },
     {
       "details": {
@@ -674,7 +702,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 7,
-      "explanation": "Watching someone stomp around on gravel and crunch celery to make one sound is a comedy routine. Sound FX's mirror: the analog performance.",
+      "explanation": "Coconut shells for horses, celery for snapping bones: a joke once you see how it's done. Sound FX's mirror: the sound performed live.",
       "glyph": "👣",
       "id": "9869A754-E4A6-4826-A0E4-C1B9EF8A67A6",
       "locked": false,
@@ -758,7 +786,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
         "voice": "none"
       },
       "edits": 10,
-      "explanation": "The dignified version of foley: digitized, triggered from a board at exactly the right frame. A beat early or late and it fails. Foley's mirror: the sound canned and cued.",
+      "explanation": "A stock clip dropped in at exactly the right frame; a beat early or late and the gag dies. Foley's mirror: the sound canned and cued.",
       "glyph": "💥",
       "id": "CA07C2F8-3FA9-4888-875A-62FC269675F9",
       "locked": false,
@@ -921,22 +949,25 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "title": "Test recording"
     },
     {
-      "details": {},
+      "details": {
+        "description": "Research and tools that try to translate animal communication into human terms.",
+        "voice": "mixed"
+      },
       "edits": 0,
-      "explanation": "",
-      "glyph": "",
-      "id": "2B56C775-DB0F-4327-85CF-50CD30F3AFAD",
+      "explanation": "Attempts to decode what animals actually say, from sperm whale codas to AI models trained on birdsong. Nobody can evaluate them yet. Animal calls' mirror: trying to understand the animal's voice instead of faking it.",
+      "glyph": "🐾",
+      "id": "C97B08EC-BF61-432F-B6ED-3713C6B51CDA",
       "locked": false,
       "rank": 7,
       "tier": "Q",
-      "title": ""
+      "title": "Animal translation"
     },
     {
       "details": {},
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "FB04253A-45E3-49EB-81DA-ADBC293E7DDA",
+      "id": "2B56C775-DB0F-4327-85CF-50CD30F3AFAD",
       "locked": false,
       "rank": 8,
       "tier": "Q",
@@ -947,7 +978,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "4AEAFED8-1431-4422-B897-5C900645EDC0",
+      "id": "FB04253A-45E3-49EB-81DA-ADBC293E7DDA",
       "locked": false,
       "rank": 9,
       "tier": "Q",
@@ -958,7 +989,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "6744EC84-EA3D-4A90-BBB0-FB766B203A72",
+      "id": "4AEAFED8-1431-4422-B897-5C900645EDC0",
       "locked": false,
       "rank": 10,
       "tier": "Q",
@@ -969,7 +1000,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "89ABE678-75B0-4E2C-A4D1-50278F09EBFE",
+      "id": "6744EC84-EA3D-4A90-BBB0-FB766B203A72",
       "locked": false,
       "rank": 11,
       "tier": "Q",
@@ -980,7 +1011,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "90E3D79C-53B8-402D-BD31-D19E28A9C4B4",
+      "id": "89ABE678-75B0-4E2C-A4D1-50278F09EBFE",
       "locked": false,
       "rank": 12,
       "tier": "Q",
@@ -991,7 +1022,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "93EF72A9-9A6D-4B30-B703-75725221F4DE",
+      "id": "90E3D79C-53B8-402D-BD31-D19E28A9C4B4",
       "locked": false,
       "rank": 13,
       "tier": "Q",
@@ -1002,7 +1033,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "9E3C11A9-0047-4D38-AD60-CD06B99553BA",
+      "id": "93EF72A9-9A6D-4B30-B703-75725221F4DE",
       "locked": false,
       "rank": 14,
       "tier": "Q",
@@ -1013,7 +1044,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "913CDEA4-427E-4B8C-AC74-0B10A9D585F2",
+      "id": "9E3C11A9-0047-4D38-AD60-CD06B99553BA",
       "locked": false,
       "rank": 15,
       "tier": "Q",
@@ -1024,7 +1055,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "F0B4B10B-D1A1-46EA-8AFB-8CE9BCBF40E0",
+      "id": "913CDEA4-427E-4B8C-AC74-0B10A9D585F2",
       "locked": false,
       "rank": 16,
       "tier": "Q",
@@ -1035,7 +1066,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "E4A76875-5A9A-4B2A-8964-735653E60C73",
+      "id": "F0B4B10B-D1A1-46EA-8AFB-8CE9BCBF40E0",
       "locked": false,
       "rank": 17,
       "tier": "Q",
@@ -1046,7 +1077,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "F889220F-D09D-49D8-AA93-63A1257ECD7F",
+      "id": "E4A76875-5A9A-4B2A-8964-735653E60C73",
       "locked": false,
       "rank": 18,
       "tier": "Q",
@@ -1057,7 +1088,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "58DCB8C9-AF6D-4A42-B6A3-DFEEFD951647",
+      "id": "F889220F-D09D-49D8-AA93-63A1257ECD7F",
       "locked": false,
       "rank": 19,
       "tier": "Q",
@@ -1068,7 +1099,7 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "612F8FCB-0998-46A5-B0BC-4B0C875424BF",
+      "id": "58DCB8C9-AF6D-4A42-B6A3-DFEEFD951647",
       "locked": false,
       "rank": 20,
       "tier": "Q",
@@ -1079,42 +1110,9 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "edits": 0,
       "explanation": "",
       "glyph": "",
-      "id": "96B4400A-E6F1-41CE-8E91-03E6541C70BF",
+      "id": "612F8FCB-0998-46A5-B0BC-4B0C875424BF",
       "locked": false,
       "rank": 21,
-      "tier": "Q",
-      "title": ""
-    },
-    {
-      "details": {},
-      "edits": 0,
-      "explanation": "",
-      "glyph": "",
-      "id": "06D7C82A-EB0E-4590-9558-1FB66260AB6A",
-      "locked": false,
-      "rank": 22,
-      "tier": "Q",
-      "title": ""
-    },
-    {
-      "details": {},
-      "edits": 0,
-      "explanation": "",
-      "glyph": "",
-      "id": "841AD107-785B-46C1-B924-2A79D866E82C",
-      "locked": false,
-      "rank": 23,
-      "tier": "Q",
-      "title": ""
-    },
-    {
-      "details": {},
-      "edits": 0,
-      "explanation": "",
-      "glyph": "",
-      "id": "11386D8C-E9A8-4D9A-8546-C2788C915AEB",
-      "locked": false,
-      "rank": 24,
       "tier": "Q",
       "title": ""
     },
@@ -1201,9 +1199,23 @@ Things whose main purpose is to be listened to, at the level of a format or kind
       "rank": 6,
       "tier": "K",
       "title": "AI-generated song"
+    },
+    {
+      "details": {
+        "description": "Calls that imitate animals to lure or locate them: duck, elk and turkey calls, owl hoots, birders' pishing and vocal mimicry.",
+        "voice": "none"
+      },
+      "edits": 0,
+      "explanation": "A duck call works like a duck without being one; its whole job is a disguise that fools the animal into answering. Animal translation's mirror: faking the animal's voice to fool it.",
+      "glyph": "🦆",
+      "id": "B1DBA94F-CEC9-43B6-BBB1-26D47E9A76C1",
+      "locked": false,
+      "rank": 7,
+      "tier": "K",
+      "title": "Animal calls"
     }
   ],
-  "modified": "2026-12-09T01:04:00Z",
+  "modified": "2026-12-09T23:10:00Z",
   "name": "Things to listen to",
   "placeholders": 88,
   "schema": [
